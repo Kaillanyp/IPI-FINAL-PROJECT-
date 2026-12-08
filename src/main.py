@@ -4,6 +4,13 @@ import numpy as np
 from color_transform import rgb_to_decorrelated, decorrelated_to_rgb
 from io_utils import load_image, save_image
 from metrics import mse, psnr
+from noise import add_gaussian_noise
+
+def generate_noisy_image_sample(image_argv):
+    """Gera a imagem ruidosa para testes"""
+    image = load_image(image_argv)
+    noisy = add_gaussian_noise(image, sigma=25, seed=42)
+    save_image("images/example1_noisy.png", noisy)
 
 def demonstrate_color_reconstruction(image: np.ndarray, image_argv) -> None:
     """Demonstra a transformação de cor e a reconstrução da imagem.
@@ -34,6 +41,7 @@ def demonstrate_color_reconstruction(image: np.ndarray, image_argv) -> None:
     print("Reconstrução praticamente igual à original: OK")
 
 
+
 def main():
     # recebe o caminho da imagem pelo terminal
     if len(sys.argv) != 2:
@@ -43,6 +51,9 @@ def main():
     image = load_image(sys.argv[1])
 
     demonstrate_color_reconstruction(image, sys.argv[1])
+
+    # a linha abaixo cria uma imagem ruidosa para testes, já está disponível em images/example1.noisy.png
+    # generate_noisy_image_sample(sys.argv[1])
 
 if __name__ == "__main__":
     main()

@@ -1,6 +1,7 @@
 import numpy as np
 
 from src.noise import add_gaussian_noise
+from src.color_transform import rgb_to_decorrelated
 
 
 def test_gaussian_noise():
@@ -34,6 +35,17 @@ def test_gaussian_noise():
     print("Desvio-padrão próximo de sigma: OK")
     print("Imagem original preservada: OK")
 
+def test_grayscale_chrominance():
+    """Verifica se imagens com R = G = B geram crominância nula."""
+
+    image = np.full((10, 10, 3), 128, dtype=np.float64)
+    decorrelated = rgb_to_decorrelated(image)
+
+    assert np.allclose(decorrelated[:, :, 1:], 0, atol=1e-10)
+
+    print("Crominância para imagem em tons de cinza: OK")
+
 
 if __name__ == "__main__":
     test_gaussian_noise()
+    test_grayscale_chrominance()
