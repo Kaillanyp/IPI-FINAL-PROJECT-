@@ -35,3 +35,28 @@ def load_image(path: str) -> np.ndarray:
     assert image_array.dtype == np.float64
 
     return image_array
+
+from PIL import Image
+import numpy as np
+
+
+def save_image(path: str, img: np.ndarray) -> None:
+    """Salva uma imagem após limitar e converter seus valores para uint8.
+
+    Args:
+        path: Caminho onde a imagem será salva.
+        img: Imagem representada como array NumPy, em tons de cinza
+            (H, W) ou RGB (H, W, 3).
+    """
+
+    # Limita os valores ao intervalo válido de intensidade.
+    img = np.clip(img, 0, 255)
+
+    # Arredonda os valores para o inteiro mais próximo.
+    img = np.floor(img + 0.5)
+
+    # Converte para o formato de 8 bits por canal.
+    img = img.astype(np.uint8)
+
+    # Cria e salva a imagem.
+    Image.fromarray(img).save(path)

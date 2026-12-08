@@ -29,5 +29,11 @@ pip install -r requirements.txt
 
 
 # Executar o programa:
-python3 src/main.py
+python3 src/main.py images/example1.jpg
+
+
+# Rodar os testes
+python3 -m tests.test_color ./images/example1.jpg
+python3 -m tests.test_noise # testes de ruído
+python3 -m tests.test_metrics # testes de ruído
 ```
