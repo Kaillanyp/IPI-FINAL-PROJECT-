@@ -15,4 +15,19 @@ Implementação de um algoritmo de remoção de ruído em imagens utilizando a T
 
 Yu, G.; Sapiro, G. (2011). _DCT Image Denoising: a Simple and Effective Image Denoising Algorithm._
 
-[Artigo completo (PDF)](./DCTImageDenoising.pdf) | [DOI](https://doi.org/10.5201/ipol.2011.ys-dct)
+[Artigo completo (PDF)](./docs/DCTImageDenoising.pdf) | [DOI](https://doi.org/10.5201/ipol.2011.ys-dct)
+
+## Rodar o projeto:
+```bash
+# criar o ambiente virtual no Linux:
+python3.12 -m venv .venv
+source .venv/bin/activate
+
+# com o ambiente virtual ativado, instalar as dependências:
+pip install --upgrade pip
+pip install -r requirements.txt
+
+
+# Executar o programa:
+python3 src/main.py
+```
