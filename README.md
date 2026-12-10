@@ -4,12 +4,12 @@ Implementação de um algoritmo de remoção de ruído em imagens utilizando a T
 
 ## Integrantes
 
-- > **Name**: Kaillany Perira Santos  
+- > **Name**: Kaillany Pereira Santos  
   > **Matrícula**: 211055488
+- > **Name**: Suyanne Sara Miranda Silva  
+  > **Matrícula**: 222006445
 - > **Name**: <--->  
   > **Matrícula**: <--->
-- > **Name**:<--->
-  > **Matrícula**:<--->
 
 ## Artigo de Referência
 
