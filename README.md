@@ -1,15 +1,15 @@
-# Projeto Final de Processamento de Imagens
+# Projeto Final de Introdução ao Processamento de Imagens
 
 Implementação de um algoritmo de remoção de ruído em imagens utilizando a Transformada Discreta do Cosseno (DCT).
 
 ## Integrantes
 
+- > **Name**: Gabriel Bismarck Gonçalves Fagundes  
+  > **Matrícula**: 170103323
 - > **Name**: Kaillany Pereira Santos  
   > **Matrícula**: 211055488
 - > **Name**: Suyanne Sara Miranda Silva  
   > **Matrícula**: 222006445
-- > **Name**: <--->  
-  > **Matrícula**: <--->
 
 ## Artigo de Referência
 
@@ -53,4 +53,6 @@ python3 -m tests.test_patches
 python3 -m tests.test_patches ./images/example1.jpg
 ```
 
-Se tudo estiver certo, a última linha será `Todos os testes passaram!`.
+## Executar os experimentos (`experiments.py`)
+
+Rode `python3 experiments.py` para executar os 330 testes e salvar os gráficos em `resultados/figs/` (`fig_conjunto_teste.png`, `fig_resultado_visual.png` e `fig_psnr_sigma.png`).
