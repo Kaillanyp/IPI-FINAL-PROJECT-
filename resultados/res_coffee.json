@@ -1,0 +1,602 @@
+[
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 35.30756661096224,
+    "time": 2.5102384999991045
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 34.220262672119844,
+    "time": 2.3371084999962477
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 34.894716717587755,
+    "time": 7.520582500001183
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 33.68688251418731,
+    "time": 7.14743720000115
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 31.545894771738382,
+    "time": 2.226825199999439
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 30.406998640192292,
+    "time": 2.236671999999089
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 31.122200653243375,
+    "time": 7.436302800000703
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 29.911346456925916,
+    "time": 7.316436999994039
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 29.373315658956876,
+    "time": 2.408378600004653
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 28.346026011236653,
+    "time": 2.373124400000961
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 29.06036515850849,
+    "time": 7.409572200005641
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 27.938707906823957,
+    "time": 7.321241700003156
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 26.524091730581837,
+    "time": 2.4295177000021795
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 25.84646068661495,
+    "time": 2.2851701000035973
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 26.63652829256314,
+    "time": 7.251821399993787
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 25.6806395063839,
+    "time": 7.377474900000379
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 22.670047659024743,
+    "time": 2.2791526000000886
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 22.39571808689881,
+    "time": 2.253046899997571
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 23.539763275415897,
+    "time": 7.233885599998757
+  },
+  {
+    "img": "coffee",
+    "seed": 42,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 22.86335514540083,
+    "time": 7.348337799994624
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 35.34706460794456,
+    "time": 2.3336192999995546
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 34.27054286919254,
+    "time": 2.318847700000333
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 34.92726899004949,
+    "time": 7.392764199998055
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 33.73717350249605,
+    "time": 7.375743100004911
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 31.554965376498107,
+    "time": 2.2197062999985064
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 30.411925445819428,
+    "time": 2.440927900002862
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 31.154229902086804,
+    "time": 7.5842604999998
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 29.922947905442875,
+    "time": 7.62497290000465
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 29.328409128720235,
+    "time": 2.3433719000022393
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 28.307230046037148,
+    "time": 2.401854399999138
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 29.076334549689147,
+    "time": 7.184599799998978
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 27.878791015483447,
+    "time": 7.458180599998741
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.17816676959207,
+    "psnr_den": 26.501203093074114,
+    "time": 2.3944852000058745
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.17816676959207,
+    "psnr_den": 25.752413245834195,
+    "time": 2.3383018000022275
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.17816676959207,
+    "psnr_den": 26.60671596872261,
+    "time": 7.586955799997668
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.17816676959207,
+    "psnr_den": 25.60913826302816,
+    "time": 7.696718300001521
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 22.646325037709843,
+    "time": 2.343043900000339
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 22.298313474939903,
+    "time": 2.3848179999986314
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 23.523346669463123,
+    "time": 7.285780899997917
+  },
+  {
+    "img": "coffee",
+    "seed": 43,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 22.86321012166395,
+    "time": 7.5203461999990395
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 35.38333302573011,
+    "time": 2.260322100002668
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 34.32243132593119,
+    "time": 2.2719737000006717
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 34.96650063799747,
+    "time": 7.471205599998939
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 33.77224745314149,
+    "time": 7.470213300002797
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 31.620022927151755,
+    "time": 2.2683361999952467
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 30.472440766188697,
+    "time": 2.340443300003244
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 31.192167306809285,
+    "time": 7.309712800000852
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 29.988525517914386,
+    "time": 7.383680099999765
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 29.425594577705287,
+    "time": 2.258336300001247
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 28.393561332741598,
+    "time": 2.3147506000022986
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 29.147062141966245,
+    "time": 7.322362200000498
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 27.97178903494704,
+    "time": 7.246045300002152
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 26.60671802395896,
+    "time": 2.3020862999983365
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 25.84438175742584,
+    "time": 2.3777509999999893
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 26.753041099288485,
+    "time": 7.111441400003969
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 25.674649144154017,
+    "time": 6.9575639000031515
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 22.65811667144333,
+    "time": 2.2903453999970225
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 22.343685661452298,
+    "time": 2.2979294000033406
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 23.601936412745662,
+    "time": 5.976426500004891
+  },
+  {
+    "img": "coffee",
+    "seed": 44,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 22.864509619455276,
+    "time": 6.042319699998188
+  }
+]

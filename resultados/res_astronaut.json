@@ -1,0 +1,602 @@
+[
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 35.08756907269849,
+    "time": 1.141917499997362
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 33.47334044023477,
+    "time": 1.1268545999992057
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 34.47923877178233,
+    "time": 3.897963700001128
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 32.73625350076947,
+    "time": 3.9752731999979005
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 30.828983692053864,
+    "time": 1.1668463000023621
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 29.073087183218327,
+    "time": 1.1446626000033575
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 30.302471916950033,
+    "time": 4.347048600000562
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 28.43448394746219,
+    "time": 4.4385449000037625
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 28.402444059270316,
+    "time": 1.146003900001233
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 26.728313650736148,
+    "time": 1.145380699999805
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 28.00646288953248,
+    "time": 5.61143450000236
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 26.185064205220996,
+    "time": 5.612447400002566
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 25.555154821387745,
+    "time": 1.086626399999659
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 24.10056884426605,
+    "time": 1.0762097000042559
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 25.30931389815159,
+    "time": 7.096318500000052
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 23.672467438131125,
+    "time": 6.956734899998992
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 21.80858655902563,
+    "time": 2.0590586999969673
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 20.963049722534475,
+    "time": 2.0373610999959055
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 22.07074250313908,
+    "time": 7.368121699997573
+  },
+  {
+    "img": "astronaut",
+    "seed": 42,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 20.741056325241406,
+    "time": 7.56702779999614
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 35.090370686305796,
+    "time": 2.510071600001538
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 33.498870020387066,
+    "time": 2.47266959999979
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 34.48779276012474,
+    "time": 6.080084500004887
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 32.75311582673157,
+    "time": 6.609868599996844
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.136966943032824,
+    "psnr_den": 30.867147800208986,
+    "time": 2.3173079999978654
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.136966943032824,
+    "psnr_den": 29.089330765342538,
+    "time": 2.434989699999278
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.136966943032824,
+    "psnr_den": 30.327383396355504,
+    "time": 4.372835199996189
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.136966943032824,
+    "psnr_den": 28.453877381567207,
+    "time": 4.32613929999934
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 28.479004660163664,
+    "time": 1.2449636999954237
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 26.71835902047011,
+    "time": 1.6840687000003527
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 28.06837524855789,
+    "time": 5.718556300002092
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 26.199087284254524,
+    "time": 4.116175800001656
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 25.644146570049475,
+    "time": 1.3718804999953136
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 24.060120474743766,
+    "time": 1.584785400002147
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 25.395028411392673,
+    "time": 4.379264300005161
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 23.6746344003201,
+    "time": 6.308735500002513
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 21.890357898734987,
+    "time": 1.4670740000001388
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 20.944142412736227,
+    "time": 1.5251739000013913
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 22.154359383328067,
+    "time": 5.976202500001818
+  },
+  {
+    "img": "astronaut",
+    "seed": 43,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 20.73762539250975,
+    "time": 5.982744900000398
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 35.080800765111626,
+    "time": 2.008931099997426
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 33.49082557389074,
+    "time": 2.198155600002792
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 34.48479126286515,
+    "time": 7.536199999995006
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 32.74194422777864,
+    "time": 9.035814300004859
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 30.87034650821383,
+    "time": 2.3610387000007904
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 29.084522585437725,
+    "time": 2.3847219000017503
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 30.32824176227828,
+    "time": 7.551955599999928
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 28.447983260223552,
+    "time": 9.074416000003112
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 28.46887053664878,
+    "time": 2.6253167999966536
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 26.734175931764916,
+    "time": 3.1796372999961022
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 28.0486243826179,
+    "time": 9.18043089999992
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 26.205822833907554,
+    "time": 8.321170700000948
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 25.63093076000213,
+    "time": 2.183399899993674
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 24.075589394543186,
+    "time": 3.034458399997675
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 25.37684064379605,
+    "time": 7.555225500000233
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.145307340444052,
+    "psnr_den": 23.667147236137094,
+    "time": 7.2352807999996
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 21.851904828647587,
+    "time": 2.8367963999990025
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 20.972249727399408,
+    "time": 2.410644499999762
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 22.118276385504288,
+    "time": 7.862264799994591
+  },
+  {
+    "img": "astronaut",
+    "seed": 44,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 20.787164751790066,
+    "time": 7.403065400001651
+  }
+]

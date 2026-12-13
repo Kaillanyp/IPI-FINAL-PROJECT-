@@ -1,0 +1,602 @@
+[
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 35.20069252873657,
+    "time": 2.2914060999974026
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 33.098143283001185,
+    "time": 2.2916486000031
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 35.313205125827956,
+    "time": 5.078969700000016
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.106667352454057,
+    "psnr_den": 33.131871816863864,
+    "time": 4.586050400001113
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 31.367444131644802,
+    "time": 1.998893500000122
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 29.82025839460797,
+    "time": 1.9581544999964535
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 31.598842733603455,
+    "time": 5.0020214000032865
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.086067439174432,
+    "psnr_den": 29.858433983209764,
+    "time": 4.525591700003133
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 29.438198474832447,
+    "time": 1.3099940000029164
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 28.27144904542517,
+    "time": 1.2916403999988688
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 29.703867983852273,
+    "time": 4.060957300003793
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.56424225806081,
+    "psnr_den": 28.25955876318978,
+    "time": 4.041248599998653
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 27.335243152551605,
+    "time": 1.303379800003313
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 26.50976406262602,
+    "time": 1.2980271999986144
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 27.57904544020854,
+    "time": 4.132620700002008
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.127267265733682,
+    "psnr_den": 26.42807520063178,
+    "time": 4.066592999995919
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 23.63622789971357,
+    "time": 1.606559500003641
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 23.759166679701906,
+    "time": 1.578053799996269
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 24.888723858717697,
+    "time": 4.841835200000787
+  },
+  {
+    "img": "chelsea",
+    "seed": 42,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.106667352454059,
+    "psnr_den": 23.956157106235636,
+    "time": 4.916402899994864
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 35.1859555542826,
+    "time": 1.4276143000024604
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 33.07963676598546,
+    "time": 1.3428095999988727
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 35.30192146434311,
+    "time": 3.8709668000010424
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.157566856312446,
+    "psnr_den": 33.11613055648017,
+    "time": 4.400164299993776
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 31.345079991423816,
+    "time": 1.3273132000031183
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 29.777381582953637,
+    "time": 1.442469900001015
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 31.596768284416342,
+    "time": 3.984032100001059
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.13696694303282,
+    "psnr_den": 29.824139383554524,
+    "time": 3.9745571999956155
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 29.38157844231638,
+    "time": 1.4709832000007736
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 28.2257344637835,
+    "time": 1.5906963000015821
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 29.675886042591962,
+    "time": 4.978907899996557
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.615141761919197,
+    "psnr_den": 28.23436540133788,
+    "time": 4.452129700002843
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 27.278448606445757,
+    "time": 1.469280899997102
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 26.476908353414927,
+    "time": 1.19431110000005
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 27.560669229860384,
+    "time": 4.088754700002028
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.178166769592071,
+    "psnr_den": 26.435727055226536,
+    "time": 4.947013799996057
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 23.657456351204846,
+    "time": 1.115496999998868
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 23.726920709368393,
+    "time": 1.2600469999961206
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 25.026774896322653,
+    "time": 4.451830799996969
+  },
+  {
+    "img": "chelsea",
+    "seed": 43,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.157566856312446,
+    "psnr_den": 24.125722233181474,
+    "time": 4.452181300002849
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 10,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 35.17328737831368,
+    "time": 1.2846098000009079
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 10,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 33.07444509549266,
+    "time": 1.666712500002177
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 10,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 35.27937600771104,
+    "time": 5.118725200001791
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 10,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 28.124707427164427,
+    "psnr_den": 33.11674292411391,
+    "time": 4.002627000001667
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 20,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 31.355507159975144,
+    "time": 1.2950315999987652
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 20,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 29.811173550666126,
+    "time": 1.1820527000018046
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 20,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 31.571121844565504,
+    "time": 3.9999880000032135
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 20,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 22.104107513884802,
+    "psnr_den": 29.850374867985785,
+    "time": 3.880613600005745
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 30,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 29.438707364541106,
+    "time": 1.4680739999967045
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 30,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 28.265059183942466,
+    "time": 1.3863965000055032
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 30,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 29.696823619406537,
+    "time": 3.813628299998527
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 30,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 18.58228233277118,
+    "psnr_den": 28.2570844577156,
+    "time": 5.171553699998185
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 50,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 14.14530734044405,
+    "psnr_den": 27.339005264985264,
+    "time": 1.7739163000005647
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 50,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 14.14530734044405,
+    "psnr_den": 26.510759511603,
+    "time": 1.5643307999998797
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 50,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 14.14530734044405,
+    "psnr_den": 27.59854585464855,
+    "time": 3.8699152000044705
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 50,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 14.14530734044405,
+    "psnr_den": 26.473121194652215,
+    "time": 5.181567699997686
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 100,
+    "P": 8,
+    "dec": true,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 23.714500290695696,
+    "time": 1.3272400999994716
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 100,
+    "P": 8,
+    "dec": false,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 23.76965648640595,
+    "time": 1.1314497999992454
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 100,
+    "P": 16,
+    "dec": true,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 25.04213683731824,
+    "time": 4.12634049999906
+  },
+  {
+    "img": "chelsea",
+    "seed": 44,
+    "sigma": 100,
+    "P": 16,
+    "dec": false,
+    "psnr_noisy": 8.12470742716443,
+    "psnr_den": 24.071173470976195,
+    "time": 5.004593999998178
+  }
+]
