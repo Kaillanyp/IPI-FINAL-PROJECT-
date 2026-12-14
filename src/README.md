@@ -10,8 +10,9 @@ src/
 ├── noise.py            # ruído gaussiano
 ├── color_transform.py  # transformação de cor
 ├── patches.py          # patches e reconstrução
+├── dct_filter.py       # DCT 2D, limiarização rígida e IDCT 2D
 ├── metrics.py          # MSE e PSNR
-├── main.py             # demonstração
+├── main.py             # pipeline completo e interface de linha de comando (CLI)
 └── README.md
 ```
 
@@ -55,6 +56,13 @@ Trabalha com um canal 2D por vez, com patches 8×8 ou 16×16 e passo de 1 pixel.
 
 `rows=(r0, r1)` processa só uma faixa de linhas, para usar menos memória. Nesse caso, use `normalize=False`, some todas as faixas e divida por `coverage_map`.
 
+### `dct_filter.py`
+
+| Função                               | O que faz                                                                                          |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| `dct_matrix(n)`                      | Constrói a matriz DCT-II ortonormal 1D de tamanho `n×n` (usada para validação matemática).         |
+| `filter_patches_dct(patches, sigma)` | Aplica DCT 2D (`type=2, norm="ortho"`), limiarização rígida ($T = 3\sigma$) e IDCT 2D nos patches. |
+
 ### `metrics.py`
 
 | Função                      | O que faz                                                      |
@@ -64,9 +72,14 @@ Trabalha com um canal 2D por vez, com patches 8×8 ou 16×16 e passo de 1 pixel.
 
 ### `main.py`
 
-Aplica a transformação de cor e a inversa em uma imagem RGB, salva o resultado em `images/` e mostra MSE e PSNR. Ainda não aplica o filtro DCT.
+Integra todo o fluxo de remoção de ruído (descorrelação de cor, extração por faixas, filtragem DCT, agregação e reconstrução) e oferece a interface via terminal (CLI).
+
+| Função                                                                      | O que faz                                                                                               |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `denoise_image(img, sigma, patch_size=16, block_rows=32, decorrelate=True)` | Executa o pipeline completo de remoção de ruído por faixas e retorna a imagem restaurada em `[0, 255]`. |
+| `main(argv=None)`                                                           | Lê os argumentos da linha de comando, executa a filtragem, salva a imagem e exibe MSE, PSNR e tempo.    |
 
 ```bash
-# na raiz do projeto
-python3 src/main.py images/example1.jpg
+# na raiz do projeto (use python no Windows ou python3 no Linux)
+python src/main.py images/example1.jpg --add-noise --sigma 25 --output images/example1_denoised.png
 ```
